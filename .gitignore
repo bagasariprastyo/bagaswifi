@@ -1,7 +1,0 @@
-# .gitignore
-
-# Abaikan folder node_modules
-node_modules
-
-# Abaikan file environment variables
-.env
