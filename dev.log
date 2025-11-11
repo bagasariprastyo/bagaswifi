@@ -1,0 +1,575 @@
+[33m[nodemon] 3.1.10[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): server.ts src/**/*[39m
+[33m[nodemon] watching extensions: ts,tsx,js,jsx[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled / in 5.1s (785 modules)
+ GET / 200 in 5570ms
+ GET / 200 in 42ms
+ GET / 200 in 51ms
+ GET / 200 in 67ms
+ GET / 200 in 66ms
+ GET / 200 in 44ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled / in 4.5s (785 modules)
+ GET / 200 in 4956ms
+ GET / 200 in 1073ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled / in 4.9s (904 modules)
+ GET / 200 in 5286ms
+ GET / 200 in 44ms
+ GET / 200 in 41ms
+ GET / 200 in 42ms
+ GET / 200 in 36ms
+ GET / 200 in 34ms
+ GET / 200 in 37ms
+ GET / 200 in 34ms
+ GET / 200 in 45ms
+ GET / 200 in 109ms
+ GET / 200 in 109ms
+ GET / 200 in 38ms
+ GET / 200 in 39ms
+ GET / 200 in 39ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 1273ms (1111 modules)
+[next-auth][warn][NEXTAUTH_URL] 
+https://next-auth.js.org/warnings#nextauth_url
+[next-auth][warn][NO_SECRET] 
+https://next-auth.js.org/warnings#no_secret
+ GET /api/auth/session 200 in 2428ms
+ ✓ Compiled /login in 364ms (1130 modules)
+ GET /login 200 in 455ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled / in 5.5s (1014 modules)
+ GET / 200 in 5937ms
+ GET / 200 in 55ms
+ GET / 200 in 43ms
+ GET / 200 in 33ms
+ GET / 200 in 37ms
+ GET / 200 in 40ms
+ GET / 200 in 34ms
+ GET / 200 in 140ms
+ GET / 200 in 151ms
+ GET / 200 in 151ms
+ GET / 200 in 36ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 1275ms (1221 modules)
+[32m[nodemon] restarting due to changes...[39m
+[next-auth][warn][NEXTAUTH_URL] 
+https://next-auth.js.org/warnings#nextauth_url
+[next-auth][warn][NO_SECRET] 
+https://next-auth.js.org/warnings#no_secret
+ GET /api/auth/session 200 in 2404ms
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled / in 5.5s (1018 modules)
+ GET / 200 in 5979ms
+ GET / 200 in 49ms
+ GET / 200 in 41ms
+ GET / 200 in 36ms
+ GET / 200 in 45ms
+ GET / 200 in 53ms
+ GET / 200 in 35ms
+ GET / 200 in 55ms
+ GET / 200 in 145ms
+ GET / 200 in 151ms
+ GET / 200 in 151ms
+ GET / 200 in 36ms
+ GET / 200 in 34ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 1223ms (1225 modules)
+[next-auth][warn][NEXTAUTH_URL] 
+https://next-auth.js.org/warnings#nextauth_url
+[next-auth][warn][NO_SECRET] 
+https://next-auth.js.org/warnings#no_secret
+ GET /api/auth/session 200 in 2334ms
+ ✓ Compiled /login in 323ms (1236 modules)
+ GET /login 200 in 413ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled / in 5.6s (1042 modules)
+ GET / 200 in 6084ms
+ GET / 200 in 62ms
+ GET / 200 in 44ms
+ GET / 200 in 35ms
+ GET / 200 in 54ms
+ GET / 200 in 42ms
+ GET / 200 in 111ms
+ GET / 200 in 109ms
+ GET / 200 in 40ms
+ GET / 200 in 38ms
+ GET / 200 in 38ms
+ GET / 200 in 34ms
+ GET / 200 in 36ms
+ GET / 200 in 38ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 1246ms (1249 modules)
+[next-auth][warn][NEXTAUTH_URL] 
+https://next-auth.js.org/warnings#nextauth_url
+[next-auth][warn][NO_SECRET] 
+https://next-auth.js.org/warnings#no_secret
+ GET /api/auth/session 200 in 2374ms
+ ✓ Compiled /login in 334ms (1260 modules)
+ GET /login 200 in 422ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled / in 5.8s (1046 modules)
+ GET / 200 in 1410ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 1848ms (1253 modules)
+[next-auth][warn][NEXTAUTH_URL] 
+https://next-auth.js.org/warnings#nextauth_url
+[next-auth][warn][NO_SECRET] 
+https://next-auth.js.org/warnings#no_secret
+ GET /api/auth/session 200 in 2957ms
+ ✓ Compiled /login in 328ms (1264 modules)
+ GET /login 200 in 420ms
+ GET / 200 in 129ms
+[next-auth][warn][NEXTAUTH_URL] 
+https://next-auth.js.org/warnings#nextauth_url
+[next-auth][warn][NO_SECRET] 
+https://next-auth.js.org/warnings#no_secret
+ GET /api/auth/session 200 in 76ms
+ GET /login 200 in 14ms
+   Reload env: .env
+ ✓ Compiled in 194ms (479 modules)
+ ✓ Compiled / in 278ms (540 modules)
+ GET / 200 in 577ms
+ ✓ Compiled /api/auth/[...nextauth] in 140ms (778 modules)
+ GET /api/auth/session 200 in 323ms
+ ✓ Compiled /login in 147ms (785 modules)
+ GET /login 200 in 226ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled / in 6.6s (1046 modules)
+ GET / 200 in 7109ms
+ GET / 200 in 88ms
+ GET / 200 in 83ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 1532ms (1253 modules)
+ GET /api/auth/session 200 in 2663ms
+ ✓ Compiled /login in 358ms (1264 modules)
+ GET /login 200 in 449ms
+ GET / 200 in 151ms
+ GET /api/auth/session 200 in 90ms
+ GET /login 200 in 14ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled / in 6s (1046 modules)
+ GET / 200 in 2813ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 1497ms (1253 modules)
+ GET /api/auth/session 200 in 2615ms
+ ✓ Compiled /login in 385ms (1264 modules)
+ GET /login 200 in 477ms
+ GET /api/auth/providers 200 in 74ms
+ GET /api/auth/csrf 200 in 7ms
+ POST /api/auth/callback/credentials 200 in 20ms
+ GET /api/auth/session 200 in 10ms
+ GET / 200 in 23ms
+ ○ Compiling /api/dashboard/stats ...
+ ✓ Compiled /api/dashboard/stats in 536ms (1280 modules)
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT `main`.`Customer`.`id`, `main`.`Customer`.`name`, `main`.`Customer`.`phone`, `main`.`Customer`.`address`, `main`.`Customer`.`monthlyFee`, `main`.`Customer`.`dueDate`, `main`.`Customer`.`isActive`, `main`.`Customer`.`createdAt`, `main`.`Customer`.`updatedAt` FROM `main`.`Customer` WHERE 1=1 ORDER BY `main`.`Customer`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/customers 200 in 656ms
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE `main`.`Customer`.`isActive` = ? LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT `main`.`Payment`.`id`, `main`.`Payment`.`customerId`, `main`.`Payment`.`amount`, `main`.`Payment`.`paymentDate`, `main`.`Payment`.`month`, `main`.`Payment`.`year`, `main`.`Payment`.`status`, `main`.`Payment`.`createdAt`, `main`.`Payment`.`updatedAt` FROM `main`.`Payment` WHERE (`main`.`Payment`.`month` = ? AND `main`.`Payment`.`year` = ? AND `main`.`Payment`.`status` = ?) LIMIT ? OFFSET ?
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE (`main`.`Customer`.`isActive` = ? AND `main`.`Customer`.`dueDate` < ? AND NOT EXISTS(SELECT `t0`.`customerId` FROM `main`.`Payment` AS `t0` WHERE (`t0`.`month` = ? AND `t0`.`year` = ? AND `t0`.`status` = ? AND (`main`.`Customer`.`id`) = (`t0`.`customerId`) AND `t0`.`customerId` IS NOT NULL))) LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE (`main`.`Customer`.`isActive` = ? AND NOT EXISTS(SELECT `t0`.`customerId` FROM `main`.`Payment` AS `t0` WHERE (`t0`.`month` = ? AND `t0`.`year` = ? AND `t0`.`status` = ? AND (`main`.`Customer`.`id`) = (`t0`.`customerId`) AND `t0`.`customerId` IS NOT NULL))) LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`VoucherSale`.`id` FROM `main`.`VoucherSale` WHERE (`main`.`VoucherSale`.`saleDate` >= ? AND `main`.`VoucherSale`.`saleDate` < ?) LIMIT ? OFFSET ?) AS `sub`
+ GET /api/dashboard/stats 200 in 607ms
+ GET /api/auth/session 200 in 110ms
+prisma:query SELECT 1
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE `main`.`Customer`.`isActive` = ? LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT `main`.`Payment`.`id`, `main`.`Payment`.`customerId`, `main`.`Payment`.`amount`, `main`.`Payment`.`paymentDate`, `main`.`Payment`.`month`, `main`.`Payment`.`year`, `main`.`Payment`.`status`, `main`.`Payment`.`createdAt`, `main`.`Payment`.`updatedAt` FROM `main`.`Payment` WHERE (`main`.`Payment`.`month` = ? AND `main`.`Payment`.`year` = ? AND `main`.`Payment`.`status` = ?) LIMIT ? OFFSET ?
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE (`main`.`Customer`.`isActive` = ? AND `main`.`Customer`.`dueDate` < ? AND NOT EXISTS(SELECT `t0`.`customerId` FROM `main`.`Payment` AS `t0` WHERE (`t0`.`month` = ? AND `t0`.`year` = ? AND `t0`.`status` = ? AND (`main`.`Customer`.`id`) = (`t0`.`customerId`) AND `t0`.`customerId` IS NOT NULL))) LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE (`main`.`Customer`.`isActive` = ? AND NOT EXISTS(SELECT `t0`.`customerId` FROM `main`.`Payment` AS `t0` WHERE (`t0`.`month` = ? AND `t0`.`year` = ? AND `t0`.`status` = ? AND (`main`.`Customer`.`id`) = (`t0`.`customerId`) AND `t0`.`customerId` IS NOT NULL))) LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`VoucherSale`.`id` FROM `main`.`VoucherSale` WHERE (`main`.`VoucherSale`.`saleDate` >= ? AND `main`.`VoucherSale`.`saleDate` < ?) LIMIT ? OFFSET ?) AS `sub`
+ GET /api/dashboard/stats 200 in 16ms
+ GET / 200 in 194ms
+ GET /api/auth/session 200 in 16ms
+prisma:query SELECT 1
+prisma:query SELECT `main`.`Customer`.`id`, `main`.`Customer`.`name`, `main`.`Customer`.`phone`, `main`.`Customer`.`address`, `main`.`Customer`.`monthlyFee`, `main`.`Customer`.`dueDate`, `main`.`Customer`.`isActive`, `main`.`Customer`.`createdAt`, `main`.`Customer`.`updatedAt` FROM `main`.`Customer` WHERE 1=1 ORDER BY `main`.`Customer`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/customers 200 in 9ms
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE `main`.`Customer`.`isActive` = ? LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT `main`.`Payment`.`id`, `main`.`Payment`.`customerId`, `main`.`Payment`.`amount`, `main`.`Payment`.`paymentDate`, `main`.`Payment`.`month`, `main`.`Payment`.`year`, `main`.`Payment`.`status`, `main`.`Payment`.`createdAt`, `main`.`Payment`.`updatedAt` FROM `main`.`Payment` WHERE (`main`.`Payment`.`month` = ? AND `main`.`Payment`.`year` = ? AND `main`.`Payment`.`status` = ?) LIMIT ? OFFSET ?
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE (`main`.`Customer`.`isActive` = ? AND `main`.`Customer`.`dueDate` < ? AND NOT EXISTS(SELECT `t0`.`customerId` FROM `main`.`Payment` AS `t0` WHERE (`t0`.`month` = ? AND `t0`.`year` = ? AND `t0`.`status` = ? AND (`main`.`Customer`.`id`) = (`t0`.`customerId`) AND `t0`.`customerId` IS NOT NULL))) LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE (`main`.`Customer`.`isActive` = ? AND NOT EXISTS(SELECT `t0`.`customerId` FROM `main`.`Payment` AS `t0` WHERE (`t0`.`month` = ? AND `t0`.`year` = ? AND `t0`.`status` = ? AND (`main`.`Customer`.`id`) = (`t0`.`customerId`) AND `t0`.`customerId` IS NOT NULL))) LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`VoucherSale`.`id` FROM `main`.`VoucherSale` WHERE (`main`.`VoucherSale`.`saleDate` >= ? AND `main`.`VoucherSale`.`saleDate` < ?) LIMIT ? OFFSET ?) AS `sub`
+ GET /api/dashboard/stats 200 in 13ms
+ GET / 200 in 42ms
+ POST /api/auth/callback/credentials 302 in 18ms
+ GET /api/auth/session 200 in 10ms
+prisma:query SELECT `main`.`Customer`.`id`, `main`.`Customer`.`name`, `main`.`Customer`.`phone`, `main`.`Customer`.`address`, `main`.`Customer`.`monthlyFee`, `main`.`Customer`.`dueDate`, `main`.`Customer`.`isActive`, `main`.`Customer`.`createdAt`, `main`.`Customer`.`updatedAt` FROM `main`.`Customer` WHERE 1=1 ORDER BY `main`.`Customer`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/customers 200 in 7ms
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE `main`.`Customer`.`isActive` = ? LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT `main`.`Payment`.`id`, `main`.`Payment`.`customerId`, `main`.`Payment`.`amount`, `main`.`Payment`.`paymentDate`, `main`.`Payment`.`month`, `main`.`Payment`.`year`, `main`.`Payment`.`status`, `main`.`Payment`.`createdAt`, `main`.`Payment`.`updatedAt` FROM `main`.`Payment` WHERE (`main`.`Payment`.`month` = ? AND `main`.`Payment`.`year` = ? AND `main`.`Payment`.`status` = ?) LIMIT ? OFFSET ?
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE (`main`.`Customer`.`isActive` = ? AND `main`.`Customer`.`dueDate` < ? AND NOT EXISTS(SELECT `t0`.`customerId` FROM `main`.`Payment` AS `t0` WHERE (`t0`.`month` = ? AND `t0`.`year` = ? AND `t0`.`status` = ? AND (`main`.`Customer`.`id`) = (`t0`.`customerId`) AND `t0`.`customerId` IS NOT NULL))) LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE (`main`.`Customer`.`isActive` = ? AND NOT EXISTS(SELECT `t0`.`customerId` FROM `main`.`Payment` AS `t0` WHERE (`t0`.`month` = ? AND `t0`.`year` = ? AND `t0`.`status` = ? AND (`main`.`Customer`.`id`) = (`t0`.`customerId`) AND `t0`.`customerId` IS NOT NULL))) LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`VoucherSale`.`id` FROM `main`.`VoucherSale` WHERE (`main`.`VoucherSale`.`saleDate` >= ? AND `main`.`VoucherSale`.`saleDate` < ?) LIMIT ? OFFSET ?) AS `sub`
+ GET /api/dashboard/stats 200 in 11ms
+ GET / 200 in 44ms
+ GET /api/auth/session 200 in 18ms
+prisma:query SELECT `main`.`Customer`.`id`, `main`.`Customer`.`name`, `main`.`Customer`.`phone`, `main`.`Customer`.`address`, `main`.`Customer`.`monthlyFee`, `main`.`Customer`.`dueDate`, `main`.`Customer`.`isActive`, `main`.`Customer`.`createdAt`, `main`.`Customer`.`updatedAt` FROM `main`.`Customer` WHERE 1=1 ORDER BY `main`.`Customer`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/customers 200 in 8ms
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE `main`.`Customer`.`isActive` = ? LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT `main`.`Payment`.`id`, `main`.`Payment`.`customerId`, `main`.`Payment`.`amount`, `main`.`Payment`.`paymentDate`, `main`.`Payment`.`month`, `main`.`Payment`.`year`, `main`.`Payment`.`status`, `main`.`Payment`.`createdAt`, `main`.`Payment`.`updatedAt` FROM `main`.`Payment` WHERE (`main`.`Payment`.`month` = ? AND `main`.`Payment`.`year` = ? AND `main`.`Payment`.`status` = ?) LIMIT ? OFFSET ?
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE (`main`.`Customer`.`isActive` = ? AND `main`.`Customer`.`dueDate` < ? AND NOT EXISTS(SELECT `t0`.`customerId` FROM `main`.`Payment` AS `t0` WHERE (`t0`.`month` = ? AND `t0`.`year` = ? AND `t0`.`status` = ? AND (`main`.`Customer`.`id`) = (`t0`.`customerId`) AND `t0`.`customerId` IS NOT NULL))) LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Customer`.`id` FROM `main`.`Customer` WHERE (`main`.`Customer`.`isActive` = ? AND NOT EXISTS(SELECT `t0`.`customerId` FROM `main`.`Payment` AS `t0` WHERE (`t0`.`month` = ? AND `t0`.`year` = ? AND `t0`.`status` = ? AND (`main`.`Customer`.`id`) = (`t0`.`customerId`) AND `t0`.`customerId` IS NOT NULL))) LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`VoucherSale`.`id` FROM `main`.`VoucherSale` WHERE (`main`.`VoucherSale`.`saleDate` >= ? AND `main`.`VoucherSale`.`saleDate` < ?) LIMIT ? OFFSET ?) AS `sub`
+ GET /api/dashboard/stats 200 in 11ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled / in 5.7s (1046 modules)
+ GET / 200 in 6204ms
+ GET / 200 in 60ms
+ GET / 200 in 42ms
+ GET / 200 in 73ms
+ GET / 200 in 69ms
+ GET / 200 in 36ms
+ GET / 200 in 149ms
+ GET / 200 in 148ms
+ GET / 200 in 145ms
+ GET / 200 in 42ms
+ GET / 200 in 40ms
+ GET / 200 in 40ms
+ GET / 200 in 37ms
+ GET / 200 in 38ms
+ GET / 200 in 44ms
+ GET / 200 in 40ms
+ ○ Compiling /api/auth/[...nextauth] ...
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling /login ...
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled / in 5.3s (1046 modules)
+ GET / 200 in 6087ms
+ GET / 200 in 103ms
+ GET / 200 in 104ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled / in 6.7s (1065 modules)
+ POST /api/login-test 200 in 7006ms
+ GET / 200 in 6960ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 1590ms (1276 modules)
+ POST /api/login-test 200 in 714ms
+ GET /api/auth/session 200 in 1974ms
+ GET /login 200 in 1997ms
+ GET / 200 in 898ms
+ POST /api/auth/_log 200 in 1542ms
+ GET /login 200 in 18ms
+ GET /api/auth/session 200 in 19ms
+ POST /api/login-test 200 in 7ms
+ GET / 200 in 36ms
+ GET /login 200 in 14ms
+ GET /api/auth/session 200 in 17ms
+ POST /api/login-test 401 in 6ms
+ GET / 200 in 34ms
+ GET /api/auth/session 200 in 31ms
+ GET /login 200 in 37ms
+ GET / 200 in 50ms
+ GET /api/auth/session 200 in 41ms
+ GET /login 200 in 46ms
+ GET /api/auth/session 200 in 22ms
+ GET / 200 in 37ms
+ GET /api/auth/session 200 in 25ms
+ GET /login 200 in 28ms
+ GET / 200 in 45ms
+ GET /api/auth/session 200 in 34ms
+ GET /login 200 in 40ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+   Reload env: .env
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled / in 6.2s (1046 modules)
+ GET / 200 in 4046ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 1750ms (1262 modules)
+ GET /login 200 in 2138ms
+ GET /api/auth/session 200 in 2154ms
+ GET / 200 in 979ms
+ POST /api/auth/_log 200 in 1688ms
+ GET /login 200 in 20ms
+ GET /api/auth/session 200 in 27ms
+ GET / 200 in 38ms
+ GET /api/auth/session 200 in 26ms
+ GET /login 200 in 31ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled / in 5.7s (1046 modules)
+ GET / 200 in 3614ms
+ ○ Compiling /api/test-mongodb ...
+ ✓ Compiled /api/test-mongodb in 1988ms (1278 modules)
+ GET /login 200 in 2595ms
+ GET /api/auth/session 200 in 3345ms
+MongoDB connection error: MongoServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongoServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017)
+    at async GET (src/app/api/test-mongodb/route.ts:6:19)
+  4 | export async function GET() {
+  5 |   try {
+> 6 |     const client = await clientPromise
+    |                   ^
+  7 |     const db = client.db('sha-wifi')
+  8 |     
+  9 |     // Test connection {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: MongoNetworkError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+      at <unknown> (MongoNetworkError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017) {
+    errorLabelSet: Set(1) { 'ResetPool' },
+    beforeHandshake: false,
+    [cause]: [AggregateError: ] { code: 'ECONNREFUSED' }
+  }
+}
+ GET /api/test-mongodb 500 in 32440ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+ ○ Compiling / ...
+ ✓ Compiled /api/test-mongodb in 6.7s (1035 modules)
+ GET /api/test-mongodb 200 in 6608ms
+ GET / 200 in 7469ms
+ GET / 200 in 48ms
+ GET / 200 in 137ms
+ GET / 200 in 114ms
+ GET / 200 in 65ms
+ GET / 200 in 68ms
+ GET / 200 in 40ms
+ GET / 200 in 36ms
+ GET / 200 in 39ms
+ GET / 200 in 44ms
+ GET / 200 in 44ms
+ GET / 200 in 33ms
+ GET / 200 in 39ms
+ ✓ Compiled /api/login-test in 489ms (1037 modules)
+ POST /api/login-test 200 in 538ms
+ GET / 200 in 536ms
+ ✓ Compiled /api/customers in 225ms (1041 modules)
+Using mock database for development
+ GET /api/customers 200 in 278ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 1791ms (1284 modules)
+ GET /login 200 in 2043ms
+ GET /api/auth/session 200 in 2817ms
+ ⨯ unhandledRejection: MongoServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongoServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: MongoNetworkError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+      at <unknown> (MongoNetworkError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017) {
+    errorLabelSet: Set(1) { 'ResetPool' },
+    beforeHandshake: false,
+    [cause]: [AggregateError: ] { code: 'ECONNREFUSED' }
+  }
+}
+ ⨯ unhandledRejection:  MongoServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongoServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: MongoNetworkError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+      at <unknown> (MongoNetworkError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017) {
+    errorLabelSet: Set(1) { 'ResetPool' },
+    beforeHandshake: false,
+    [cause]: [AggregateError: ] { code: 'ECONNREFUSED' }
+  }
+}
+ GET / 200 in 138ms
+ GET /api/auth/session 200 in 46ms
+ GET /login 200 in 51ms
+ GET /api/test-mongodb 200 in 16ms
+ GET / 200 in 42ms
+ GET /login 200 in 15ms
+ GET /api/auth/session 200 in 21ms
+ POST /api/login-test 200 in 9ms
+ GET / 200 in 49ms
+ GET /login 200 in 15ms
+ GET /api/auth/session 200 in 20ms
+ GET /api/auth/session 200 in 21ms
+ GET / 200 in 38ms
+ GET / 200 in 42ms
+ GET /api/auth/session 200 in 23ms
+ GET /login 200 in 16ms
+ GET / 200 in 44ms
+ GET /login 200 in 19ms
+ GET /api/auth/session 200 in 19ms
+ GET /api/auth/session 200 in 16ms
+ GET /api/auth/session 200 in 22ms
+ GET /api/auth/session 200 in 20ms
